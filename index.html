@@ -1,0 +1,443 @@
+git <!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Syafiraaa Imutt | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#022100",
+                    "primary-container": "#d23284",
+                    "surface-container": "#ffe8ee",
+                    "surface-container-lowest": "#ffffff",
+                    "background": "#fff8f8",
+                    "on-primary-fixed": "#3e0022",
+                    "surface-container-highest": "#f5dce3",
+                    "primary": "#b10e6b",
+                    "on-secondary-container": "#7c3d63",
+                    "outline": "#8b7079",
+                    "tertiary-container": "#1b8700",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#fff8f8",
+                    "on-primary-fixed-variant": "#8c0053",
+                    "secondary-container": "#ffaeda",
+                    "secondary-fixed": "#ffd8ea",
+                    "on-background": "#25181d",
+                    "on-tertiary-fixed-variant": "#0d5300",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#84fd64",
+                    "primary-fixed-dim": "#ffb0cd",
+                    "on-tertiary-container": "#f8ffef",
+                    "surface-container-high": "#fbe2e9",
+                    "on-secondary": "#ffffff",
+                    "surface": "#fff8f8",
+                    "secondary": "#8a486f",
+                    "surface-tint": "#b4136d",
+                    "on-primary-container": "#fffbff",
+                    "outline-variant": "#debec8",
+                    "inverse-surface": "#3b2c31",
+                    "surface-container-low": "#fff0f3",
+                    "on-secondary-fixed": "#3a0329",
+                    "secondary-fixed-dim": "#ffaeda",
+                    "surface-variant": "#f5dce3",
+                    "on-surface": "#25181d",
+                    "inverse-on-surface": "#ffecf1",
+                    "on-surface-variant": "#574048",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#68e04b",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#ffd9e4",
+                    "on-secondary-fixed-variant": "#6f3157",
+                    "surface-dim": "#ecd4db",
+                    "tertiary": "#136b00",
+                    "inverse-primary": "#ffb0cd",
+                    "on-tertiary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "6rem",
+                    "container-max": "1280px",
+                    "base": "4px",
+                    "sm": "1rem",
+                    "gutter": "24px",
+                    "xs": "0.5rem",
+                    "lg": "3rem",
+                    "md": "1.5rem"
+            },
+            "fontFamily": {
+                    "body-md": ["Manrope"],
+                    "body-lg": ["Manrope"],
+                    "label-sm": ["Manrope"],
+                    "headline-lg": ["Epilogue"],
+                    "display-xl": ["Epilogue"],
+                    "headline-md": ["Epilogue"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "display-xl": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(177, 14, 107, 0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body-md text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed-variant">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl border-b border-pink-100 dark:border-pink-900/30 shadow-sm shadow-pink-500/5">
+<div class="flex justify-between items-center max-w-[1280px] mx-auto px-6 h-20">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-pink-500 dark:text-pink-400" data-icon="terminal">terminal</span>
+<span class="text-2xl font-bold tracking-tighter text-slate-900 dark:text-white font-epilogue">Syafiraaa</span>
+</div>
+<nav class="hidden md:flex items-center gap-8 font-epilogue">
+<a class="text-pink-500 font-semibold border-b-2 border-pink-500 pb-1" href="#hero">Home</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-pink-500 transition-colors" href="#about">About</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-pink-500 transition-colors" href="#projects">Projects</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-pink-500 transition-colors" href="#resume">Resume</a>
+</nav>
+<button class="bg-primary hover:bg-primary-container text-on-primary px-6 py-2.5 rounded-full font-label-sm transform transition-all hover:scale-105 active:scale-95 shadow-lg shadow-primary/20">
+                Hire Me
+            </button>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-6">
+<!-- Hero Section -->
+<section class="pt-40 pb-20 md:pt-52 md:pb-32 flex flex-col md:flex-row items-center gap-16" id="hero">
+<div class="flex-1 space-y-8">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container text-primary font-label-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                    Available for New Opportunities
+                </div>
+<div class="space-y-4">
+<h1 class="font-display-xl text-display-xl text-on-background tracking-tight">
+                        Syafiraaa <span class="text-primary text-glow">Imutt</span>
+</h1>
+<p class="font-headline-md text-headline-md text-on-surface-variant max-w-xl">
+                        Web Developer &amp; <span class="italic">UI/UX Designer</span> based in Indonesia.
+                    </p>
+</div>
+<p class="text-body-lg text-on-surface-variant max-w-lg leading-relaxed">
+                    Crafting premium digital experiences through technical precision and chic aesthetics. Specializing in minimal, glassmorphic interfaces that resonate.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<a class="bg-primary text-on-primary px-8 py-4 rounded-xl font-label-sm hover:translate-y-[-2px] transition-transform duration-300 shadow-xl shadow-primary/10" href="#projects">View Portfolio</a>
+<button class="border-2 border-primary text-primary px-8 py-4 rounded-xl font-label-sm hover:bg-surface-container-low transition-colors duration-300">Download CV</button>
+</div>
+<div class="flex gap-6 pt-4">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="share">share</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="public">public</span></a>
+<a class="text-on-surface-outlined hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="alternate_email">alternate_email</span></a>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="absolute inset-0 bg-primary-container/10 rounded-[48px] blur-3xl -z-10"></div>
+<div class="relative rounded-[48px] overflow-hidden border-[12px] border-white shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500 aspect-square max-w-md mx-auto">
+<img alt="Syafiraaa Imutt" class="w-full h-full object-cover" data-alt="Professional portrait of a young woman with a friendly smile, chic minimal office background, soft warm cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7MNl4_EI08aR-lvPUP35a49zYwstklgO92dGtbYKlAkT-ce5MUnM4-VrrwZ9cSsQqeGyZ3rN8JrYISC89GPLFI8O-A0rH7vevtw6iE7eBPflsrNbr6J9amLiwvsEjDEXnJZwYu9Hghc3rShPbJrus-vfy0gifB12ivOBm5UQiSGbbxaDx51tXYHdZT2GOZlTPwO24XTbTGQcTSOK_l0Rke4QoXVEb87amtz-mvXVqGB66X0YPw2UeKwvVK7Tup6LbG5R7jjqdWZo"/>
+</div>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="py-24" id="about">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="order-2 md:order-1 glass-card p-12 rounded-[32px] border border-surface-container-highest shadow-sm">
+<h2 class="font-headline-lg text-headline-lg mb-8">My Journey</h2>
+<div class="space-y-6 text-body-md text-on-surface-variant">
+<p>
+                            Starting my academic journey in Computer Science, I quickly realized that code is the skeleton, but design is the soul of any digital product. I've spent the last 4 years bridging the gap between high-performance development and intuitive UI/UX design.
+                        </p>
+<p>
+                            My philosophy is rooted in **Modern Minimalism**. I believe a user interface should feel like fresh air—transparent, functional, and beautiful without being loud.
+                        </p>
+<div class="grid grid-cols-2 gap-6 pt-6">
+<div>
+<h4 class="font-label-sm text-primary uppercase mb-2">Education</h4>
+<p class="font-bold text-on-surface">B.S. Computer Science</p>
+<p>Top Tech University</p>
+</div>
+<div>
+<h4 class="font-label-sm text-primary uppercase mb-2">Experience</h4>
+<p class="font-bold text-on-surface">3+ Years Freelance</p>
+<p>Global Digital Agencies</p>
+</div>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<span class="font-label-sm text-primary tracking-widest uppercase mb-4 block">Introduction</span>
+<h2 class="font-headline-lg text-display-xl leading-tight mb-8">Passionate about <span class="text-primary italic">Pixel Perfection.</span></h2>
+<p class="text-body-lg text-on-surface-variant">
+                        I create digital products that solve problems and look stunning. My approach combines data-driven design decisions with an eye for chic, contemporary aesthetics.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-24">
+<div class="text-center mb-16">
+<span class="font-label-sm text-primary tracking-widest uppercase mb-4 block">Expertise</span>
+<h2 class="font-headline-lg text-headline-lg">Technical Arsenal</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Skill Card 1 -->
+<div class="p-8 rounded-3xl bg-surface-container-low border border-surface-container-highest hover:bg-white hover:shadow-xl hover:shadow-primary/5 transition-all duration-300 group">
+<div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="palette">palette</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">UI/UX Design</h3>
+<p class="text-body-md text-on-surface-variant mb-6">User journeys, wireframing, and high-fidelity prototyping using Figma and Adobe CC.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-bold text-primary">FIGMA</span>
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-bold text-primary">PROTOTYPING</span>
+</div>
+</div>
+<!-- Skill Card 2 -->
+<div class="p-8 rounded-3xl bg-surface-container-low border border-surface-container-highest hover:bg-white hover:shadow-xl hover:shadow-primary/5 transition-all duration-300 group">
+<div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="code">code</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Frontend Dev</h3>
+<p class="text-body-md text-on-surface-variant mb-6">Building responsive, accessible, and performant web applications with modern stacks.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-bold text-primary">REACT</span>
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-bold text-primary">TAILWIND</span>
+</div>
+</div>
+<!-- Skill Card 3 -->
+<div class="p-8 rounded-3xl bg-surface-container-low border border-surface-container-highest hover:bg-white hover:shadow-xl hover:shadow-primary/5 transition-all duration-300 group">
+<div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Optimization</h3>
+<p class="text-body-md text-on-surface-variant mb-6">Ensuring lighting-fast load times and SEO-friendly structures for every project.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-bold text-primary">NEXT.JS</span>
+<span class="px-3 py-1 bg-surface-container rounded-full text-xs font-bold text-primary">SEO</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section (Bento Grid Style) -->
+<section class="py-24" id="projects">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div>
+<span class="font-label-sm text-primary tracking-widest uppercase mb-4 block">Portfolio</span>
+<h2 class="font-headline-lg text-headline-lg">Selected Projects</h2>
+</div>
+<p class="max-w-md text-on-surface-variant">A curated selection of work where I've blended artistic vision with technical rigor.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Large Featured Project -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-[32px] bg-surface-container-high border border-surface-container-highest h-[500px]">
+<img alt="Dashboard Project" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Clean minimal SaaS dashboard UI design on a laptop screen, soft pink and white accents, data visualizations and clean typography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPQdjAzioc5H3W1awP5H5jVwSo2y_Af4VpS2YU2qxry6PZ3-iUb4FL0CiPls6Bi0wmnTsd-6GrsR9LynFYiqNTIOfOoSzidx1iqIkxYfZln8Ao5CU5TI0m8ugO6yflx_YG57cw7AQwTchiA7ubXinyokNL9x113rOp8j2zFAggd-qlnfA4Bh-j2TmPidG7_zRnq7QMJvVsJA6pzZ4uqWDQvRhZVjUzvJ2Rz2hBRxmDN2JxLbSMFLVbp2Q9dsiLOQ72hVg_i5MCIGs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-on-background/20 to-transparent p-12 flex flex-col justify-end">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 bg-white/20 backdrop-blur-md rounded-full text-white text-[10px] font-bold">FINTECH</span>
+<span class="px-3 py-1 bg-white/20 backdrop-blur-md rounded-full text-white text-[10px] font-bold">DASHBOARD</span>
+</div>
+<h3 class="text-white font-headline-lg text-headline-md mb-2">Lumina Financial</h3>
+<p class="text-white/80 max-w-lg mb-6">A high-end wealth management platform designed for ultra-high-net-worth individuals.</p>
+<div class="flex gap-4">
+<button class="bg-white text-primary px-6 py-2 rounded-lg font-label-sm hover:bg-primary hover:text-white transition-colors">Case Study</button>
+<button class="text-white flex items-center gap-2 hover:translate-x-1 transition-transform"><span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span></button>
+</div>
+</div>
+</div>
+<!-- Small Project 1 -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-[32px] bg-surface-container-high border border-surface-container-highest h-[500px]">
+<img alt="Product Design" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Minimalist e-commerce product page for a high-end watch, focus on macro photography and sleek white UI elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOspd23XlhjunSp4ntr_wDLbEkAd-C13GuEb0-YSMEzR73QdAwJIbtAeVoFcTAT3EsvCRyH80mPWKC3M7vSN8bAAP7O3wAh0vhzIFcVGSlyhdx-pajAcrcT7pFNBt1BoQ0V16sYa6CRtVSRC_JXSbEbzqB6tSovk6zoNOM5KYv6BCK8OvLz7zPcBRiAVIaW3-8UZ_VZ_sFor99G-ZEnB77l32iUptEVkWZ8qp_auxt4iVlGvedcNJRmhf6pLcOTP0Mu_etMU9e18E"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-on-background/20 to-transparent p-8 flex flex-col justify-end">
+<h3 class="text-white font-headline-md text-2xl mb-2">Aura E-Commerce</h3>
+<p class="text-white/80 text-sm mb-4">A boutique shopping experience focused on minimalism.</p>
+<button class="w-fit text-white flex items-center gap-2 hover:translate-x-1 transition-transform"><span class="material-symbols-outlined" data-icon="open_in_new">open_in_new</span> Live Demo</button>
+</div>
+</div>
+<!-- Small Project 2 -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-[32px] bg-surface-container-high border border-surface-container-highest h-[400px]">
+<img alt="Mobile App" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Mobile application interface showing a fitness tracking app, vibrant colors, clean card layouts and sleek typography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhoehbA0jhYkcfDDeBubiTYXsD4a4Mc0cFj6D7p8Vqp7OyzJAHaIMTSnK1Y6JGr8bCOQJBzwEQIy4LoJulMMFpswlsveVLVcNzc5u6sCENxvXXxnipCCUWYk49cpqRFmyRd6vH8IC5TfG6294VirHuP5mHJH23MBAzy-3Rh36WnVO0w--2EnYcpVHzshsSi2ueDR_BB3lq73Ih7EVCGu1RUFrcUUNaRZcVRs4Co3RbgjPU6RuQxGLzzByo_iA_G1Ks1uILQlTLbhE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-on-background/20 to-transparent p-8 flex flex-col justify-end">
+<h3 class="text-white font-headline-md text-2xl mb-2">Pulse Fitness</h3>
+<p class="text-white/80 text-sm mb-4">iOS application for tracking holistic wellness.</p>
+</div>
+</div>
+<!-- Long Project 3 -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-[32px] bg-surface-container-high border border-surface-container-highest h-[400px]">
+<img alt="Agency Web" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Modern creative agency website with large typography, bold imagery and asymmetrical layout elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAko-hLwpQUKOzU5icUV2GHlckIAsn2C20nR6s8Pm4j_LY9LYsVa0KytehhyKUfPx6GUJ3sCognsq45IimpRlObyF-VNfqOQQnf4LuTPrCrmmoLQkwlI9ejQ6oBJ5o36112de17wbeS7hSV5JRzeZi85XYVHk1Pi68m19Hq2M3Tp5_eltsje9QLd-H4V_FI-tCg_J-CGrMA4hECGBbup-hGZZFJ7iMVWk8bIIWUECy_DXJfcQ_tCoGU1dA5I8s-WK-CJPdk5hBHfTs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-on-background/20 to-transparent p-12 flex flex-col justify-end">
+<h3 class="text-white font-headline-md text-2xl mb-2">Velvet Studio</h3>
+<p class="text-white/80 text-sm mb-4">Portfolio site for a leading creative agency in Tokyo.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Resume & Education -->
+<section class="py-24 bg-surface-container-low -mx-6 px-6 rounded-[64px]" id="resume">
+<div class="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20">
+<div>
+<span class="font-label-sm text-primary tracking-widest uppercase mb-4 block">Timeline</span>
+<h2 class="font-headline-lg text-headline-lg mb-12">Education &amp; Certs</h2>
+<div class="space-y-12 relative before:absolute before:left-0 before:top-4 before:bottom-0 before:w-px before:bg-primary/20 pl-8">
+<!-- Education 1 -->
+<div class="relative">
+<div class="absolute -left-[37px] top-1.5 w-4 h-4 rounded-full bg-primary ring-4 ring-white"></div>
+<span class="font-label-sm text-primary">2020 — 2024</span>
+<h4 class="font-headline-md text-xl mt-2">B.S. Computer Science</h4>
+<p class="text-on-surface-variant font-medium">University of Digital Excellence</p>
+<p class="text-sm mt-2 text-on-surface-variant/80">Specialized in Human-Computer Interaction and Software Architecture. Graduated with First Class Honors.</p>
+</div>
+<!-- Education 2 -->
+<div class="relative">
+<div class="absolute -left-[37px] top-1.5 w-4 h-4 rounded-full bg-primary/40 ring-4 ring-white"></div>
+<span class="font-label-sm text-primary">2022</span>
+<h4 class="font-headline-md text-xl mt-2">Google UX Design Professional</h4>
+<p class="text-on-surface-variant font-medium">Coursera Specialization</p>
+<p class="text-sm mt-2 text-on-surface-variant/80">Completed intensive training on user research, empathizing with users, and building high-fidelity prototypes.</p>
+</div>
+</div>
+</div>
+<div class="space-y-8">
+<h3 class="font-headline-md text-headline-md">Certifications</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="p-6 glass-card border border-surface-container-highest rounded-2xl flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="verified">verified</span>
+<div>
+<p class="font-bold text-on-surface">AWS Certified</p>
+<p class="text-xs text-on-surface-variant">Cloud Practitioner</p>
+</div>
+</div>
+<div class="p-6 glass-card border border-surface-container-highest rounded-2xl flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="verified">verified</span>
+<div>
+<p class="font-bold text-on-surface">Meta Front-End</p>
+<p class="text-xs text-on-surface-variant">Professional Developer</p>
+</div>
+</div>
+<div class="p-6 glass-card border border-surface-container-highest rounded-2xl flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="verified">verified</span>
+<div>
+<p class="font-bold text-on-surface">Figma Mastery</p>
+<p class="text-xs text-on-surface-variant">Advanced Workflow</p>
+</div>
+</div>
+<div class="p-6 glass-card border border-surface-container-highest rounded-2xl flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="verified">verified</span>
+<div>
+<p class="font-bold text-on-surface">React Expert</p>
+<p class="text-xs text-on-surface-variant">Advanced Architecture</p>
+</div>
+</div>
+</div>
+<div class="mt-12 p-8 bg-primary rounded-3xl text-on-primary">
+<h4 class="font-headline-md text-2xl mb-4">Open to work?</h4>
+<p class="mb-6 opacity-90">I am currently looking for a full-time role as a Junior UI/UX Designer or Frontend Developer.</p>
+<button class="bg-white text-primary px-8 py-3 rounded-xl font-label-sm font-bold">Contact Me Now</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24" id="contact">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+<div>
+<span class="font-label-sm text-primary tracking-widest uppercase mb-4 block">Get in touch</span>
+<h2 class="font-display-xl text-headline-lg mb-8">Let's craft something <span class="text-primary italic">extraordinary.</span></h2>
+<p class="text-body-lg text-on-surface-variant mb-12">
+                        Whether you have a specific project in mind or just want to chat about design trends, my inbox is always open.
+                    </p>
+<div class="space-y-6">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant font-bold uppercase tracking-wider">Email</p>
+<p class="font-bold text-on-surface">hello@syafiraaa.com</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant font-bold uppercase tracking-wider">Location</p>
+<p class="font-bold text-on-surface">Jakarta, Indonesia (GMT+7)</p>
+</div>
+</div>
+</div>
+</div>
+<form class="glass-card p-10 rounded-[40px] border border-surface-container-highest shadow-xl shadow-primary/5 space-y-6">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-sm text-on-surface-variant ml-2">Name</label>
+<input class="w-full px-6 py-4 rounded-2xl bg-surface-container-low border border-outline-variant focus:border-primary focus:ring-0 transition-all outline-none" placeholder="Your name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-on-surface-variant ml-2">Email</label>
+<input class="w-full px-6 py-4 rounded-2xl bg-surface-container-low border border-outline-variant focus:border-primary focus:ring-0 transition-all outline-none" placeholder="email@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-on-surface-variant ml-2">Subject</label>
+<select class="w-full px-6 py-4 rounded-2xl bg-surface-container-low border border-outline-variant focus:border-primary focus:ring-0 transition-all outline-none appearance-none">
+<option>Collaboration Request</option>
+<option>Project Inquiry</option>
+<option>Saying Hi!</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-on-surface-variant ml-2">Message</label>
+<textarea class="w-full px-6 py-4 rounded-2xl bg-surface-container-low border border-outline-variant focus:border-primary focus:ring-0 transition-all outline-none resize-none" placeholder="Tell me about your project..." rows="5"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 rounded-2xl font-label-sm text-lg hover:bg-primary-container transition-all transform active:scale-95 shadow-lg shadow-primary/20">
+                        Send Message
+                    </button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 mt-20">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-[1280px] mx-auto px-8 gap-6">
+<div class="text-lg font-bold text-pink-500 font-epilogue">Syafiraaa.</div>
+<p class="font-epilogue text-sm text-slate-500 dark:text-slate-400">© 2024 Syafiraaa Imutt. Crafted with precision.</p>
+<div class="flex gap-8">
+<a class="text-slate-500 dark:text-slate-400 hover:text-pink-500 font-epilogue text-sm transition-transform hover:translate-y-[-2px]" href="#">GitHub</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-pink-500 font-epilogue text-sm transition-transform hover:translate-y-[-2px]" href="#">LinkedIn</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-pink-500 font-epilogue text-sm transition-transform hover:translate-y-[-2px]" href="#">Dribbble</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-pink-500 font-epilogue text-sm transition-transform hover:translate-y-[-2px]" href="#">Instagram</a>
+</div>
+</div>
+</footer>
+</body></html>
